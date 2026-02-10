@@ -1,0 +1,14 @@
+{
+  "game_id": "pokemon_red",
+  "title": "Pokémon Red",
+  "developer": "Game Freak",
+  "publisher": "Nintendo",
+  "release_date": "1996-02-27",
+  "platforms": [
+    "Game Boy"
+  ],
+  "genres": [
+    "Role-playing"
+  ],
+  "description": "A role-playing game where players capture and battle Pokémon."
+}

@@ -1,0 +1,17 @@
+{
+  "game_id": "fifa21",
+  "title": "FIFA 21",
+  "developer": "EA Vancouver",
+  "publisher": "Electronic Arts",
+  "release_date": "2020-10-09",
+  "platforms": [
+    "PlayStation 4",
+    "Xbox One",
+    "Nintendo Switch",
+    "PC"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "description": "A football simulation game in the FIFA series."
+}

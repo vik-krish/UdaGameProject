@@ -1,0 +1,15 @@
+{
+  "game_id": "gow_ragnarok",
+  "title": "God of War Ragnarök",
+  "developer": "Santa Monica Studio",
+  "publisher": "Sony Interactive Entertainment",
+  "release_date": "2022-11-09",
+  "platforms": [
+    "PlayStation 4",
+    "PlayStation 5"
+  ],
+  "genres": [
+    "Action-adventure"
+  ],
+  "description": "An action-adventure game continuing Kratos and Atreus' story in Norse realms."
+}
